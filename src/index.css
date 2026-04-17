@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #5b4636;
+  background-color: #f7f3ea;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.warm-card {
+  @apply rounded-warm bg-warmCard shadow-soft border border-warmAccent/15;
+}
+
+.warm-button {
+  @apply px-4 py-2 rounded-xl font-medium transition-all duration-250 active:scale-95;
+}
+
+.warm-button-primary {
+  @apply warm-button bg-warmPrimary text-white hover:opacity-90;
+}
+
+.warm-button-secondary {
+  @apply warm-button bg-warmAccent/20 text-warmText hover:bg-warmAccent/30;
+}
+
+.warm-input {
+  @apply w-full rounded-xl border border-warmAccent/30 bg-white/70 px-3 py-2 outline-none focus:ring-2 focus:ring-warmAccent/30;
+}
